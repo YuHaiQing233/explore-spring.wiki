@@ -406,4 +406,16 @@ public abstract class AbstractApplicationContext extends DefaultResourceLoader
 
 ```
 
+## Spring 拓展
+
+### 拓展点：BeanFactoryPostProcessor
+### 拓展点：BeanPostProcessor
+### 拓展点：ApplicationContextInitializer
+### 拓展点：Aware
+### 拓展点：FactoryBean
+### 拓展点：CommandLineRunner 与 ApplicationRunner
+### 拓展点：Bean的初始化与销毁
+### 拓展点：BeanDefinition
+### 拓展点：Spring AOP
+
 
